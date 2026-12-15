@@ -1,0 +1,20 @@
+[project]
+name = "contextiq"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Abhishek Rajpoot", email = "Dev.Abhishek.Rajpoot@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard]>=0.168.1",
+    "pydantic-settings>=2.16.4",
+]
+
+[project.scripts]
+contextiq = "contextiq:main"
+
+[build-system]
+requires = ["uv_build>=0.12.22,<0.13.0"]
+build-backend = "uv_build"
